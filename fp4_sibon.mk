@@ -13,9 +13,11 @@
 # limitations under the License.
 #
 
+allowed_list += product_manifest.xml Browser2
+
 $(call inherit-product, device/fairphone/fp4-sibon/device.mk)
 
-$(call enforce-product-packages-exist,product_manifest.xml)
+$(call enforce-product-packages-exist,$(allowed_list))
 
 PRODUCT_NAME := fp4_sibon
 PRODUCT_FLAVOR := sibon
